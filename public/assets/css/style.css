@@ -1,0 +1,140 @@
+/* public/assets/css/style.css : styles extraits du template Hexashop (version A) */
+:root {
+    --fond: #F5EFE6; --texte: #1F1B16; --accent: #B4472B;
+    --olive: #4F5B3A; --texte-2: #4A433A; --discret: #6B6358;
+    --titre: 'Fraunces', Georgia, serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--fond); color: var(--texte);
+       font-family: 'DM Sans', system-ui, sans-serif; line-height: 1.5; }
+a { color: inherit; text-decoration: none; }
+a:hover { color: var(--accent); }
+img { max-width: 100%; display: block; }
+h1, h2, h3, h4 { font-family: var(--titre); font-weight: 600; margin: 0; }
+em { font-style: italic; color: var(--accent); }
+
+.conteneur { max-width: 1280px; margin: 0 auto; padding: 0 40px; }
+.section { padding-top: 64px; padding-bottom: 64px; }
+.intro { color: var(--texte-2); font-size: 18px; max-width: 560px; }
+.sur-titre { text-transform: uppercase; letter-spacing: .12em; font-size: 13px;
+             font-weight: 700; color: var(--accent); margin: 0 0 12px; }
+.vide { color: var(--discret); font-style: italic; padding: 32px 0; }
+
+/* Boutons */
+.bouton { display: inline-block; border-radius: 999px; padding: 16px 32px; font-weight: 700;
+          background: var(--accent); color: #fff; border: 2px solid var(--accent); cursor: pointer;
+          font-family: inherit; font-size: 16px; }
+.bouton:hover { color: #fff; opacity: .9; }
+.bouton-contour { background: transparent; color: var(--texte); border-color: var(--texte);
+                  padding: 10px 24px; }
+.bouton-contour:hover { color: var(--accent); border-color: var(--accent); }
+.bouton-clair { background: var(--fond); color: var(--texte); border-color: var(--fond); }
+.bouton-clair:hover { color: var(--accent); }
+.lien-souligne { text-decoration: underline; text-underline-offset: 4px; font-weight: 500;
+                 margin-left: 24px; }
+
+/* Annonce + header */
+.annonce { background: var(--texte); color: var(--fond); text-align: center;
+           font-size: 14px; padding: 8px 16px; }
+.header { border-bottom: 1px solid var(--texte); }
+.header-barre { display: flex; align-items: center; justify-content: space-between;
+                gap: 24px; padding-top: 20px; padding-bottom: 20px; flex-wrap: wrap; }
+.logo { font-family: var(--titre); font-size: 28px; font-weight: 600; }
+.logo em { color: var(--accent); }
+.menu { display: flex; gap: 28px; flex-wrap: wrap; font-weight: 500; }
+
+/* Titres */
+.titre-section { font-size: 40px; margin-bottom: 32px; }
+.titre-page { font-size: 52px; margin: 16px 0 12px; }
+.ariane { color: var(--discret); font-size: 14px; }
+.ariane a:hover { color: var(--accent); }
+
+/* Bannière */
+.banniere { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 48px; align-items: center; padding-top: 64px; padding-bottom: 64px; }
+.banniere h1 { font-size: 64px; line-height: 1.05; margin-bottom: 20px; }
+.banniere-texte .bouton { margin-top: 12px; }
+.banniere-image { width: 100%; border-radius: 999px 999px 0 0; object-fit: cover; max-height: 560px; }
+
+/* Bande des catégories */
+.bande-olive { background: var(--olive); color: var(--fond); }
+.bande-liste { display: flex; justify-content: space-around; gap: 24px; flex-wrap: wrap;
+               padding-top: 18px; padding-bottom: 18px;
+               font-family: var(--titre); font-size: 22px; font-style: italic; }
+.bande-liste a:hover { color: #fff; }
+
+/* Grilles */
+.grille { display: grid; gap: 32px; }
+.grille-vignettes { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.grille-produits { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.grille-decalee .carte:nth-child(3n+2) { margin-top: 56px; }
+
+/* Vignettes de catégories */
+.vignette { display: block; position: relative; }
+.vignette:nth-child(even) { margin-top: 56px; }
+.vignette img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover;
+                border-radius: 999px 999px 0 0; margin-bottom: 16px; }
+.vignette-num { position: absolute; top: 16px; left: 16px; z-index: 1; font-family: var(--titre);
+                color: var(--fond); }
+.vignette h3 { font-size: 24px; }
+.vignette p { color: var(--discret); margin: 4px 0 0; }
+
+/* Nouveautés */
+.bloc-nouveautes { margin-bottom: 56px; }
+.bloc-entete { display: flex; justify-content: space-between; align-items: baseline;
+               border-bottom: 1px solid var(--texte); padding-bottom: 12px; margin-bottom: 24px; }
+.bloc-entete h3 { font-size: 28px; }
+
+/* Carte produit */
+.carte { display: block; }
+.carte img { width: 100%; aspect-ratio: 370 / 390; object-fit: cover; border-radius: 6px; }
+.carte h3 { font-size: 24px; margin: 14px 0 4px; }
+.carte.petit h3 { font-size: 20px; }
+.carte-prix { color: var(--accent); font-weight: 700; }
+
+/* Onglets */
+.onglets { display: flex; gap: 12px; flex-wrap: wrap; margin: 32px 0 40px; }
+.onglets a { border: 1px solid var(--texte); border-radius: 999px; padding: 8px 22px; font-weight: 500; }
+.onglets a:hover { color: var(--accent); border-color: var(--accent); }
+.onglets a.actif { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+/* Maroquinerie */
+.maroquinerie { background: var(--olive); color: var(--fond); }
+.maroquinerie-grille { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+                       gap: 40px; align-items: center; padding-top: 72px; padding-bottom: 72px; }
+.maroquinerie h2 { font-size: 44px; margin-bottom: 16px; }
+.maroquinerie em, .maroquinerie .sur-titre { color: #E7B9A8; }
+.maroquinerie img { border-radius: 999px 999px 0 0; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
+
+/* Newsletter */
+.newsletter { text-align: center; }
+.newsletter .intro { margin: 0 auto 24px; }
+.newsletter-form { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+.newsletter-form input { padding: 15px 24px; border-radius: 999px; border: 1px solid var(--texte);
+                         background: transparent; min-width: 300px; font-family: inherit; font-size: 16px; }
+
+/* Fiche produit */
+.fiche { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+         gap: 56px; margin-top: 32px; }
+.fiche-photo img { width: 100%; border-radius: 6px; }
+.fiche-categorie { color: var(--accent); font-weight: 700; text-transform: uppercase;
+                   letter-spacing: .1em; font-size: 13px; }
+.fiche h1 { font-size: 48px; margin: 8px 0; }
+.fiche-prix { font-family: var(--titre); font-size: 32px; margin: 0 0 16px; }
+.fiche-description { color: var(--texte-2); }
+.quantite { display: flex; align-items: center; gap: 16px; margin: 28px 0; flex-wrap: wrap; }
+.quantite button { width: 40px; height: 40px; border-radius: 999px; border: 1px solid var(--texte);
+                   background: transparent; font-size: 20px; cursor: pointer; }
+.quantite button:hover { border-color: var(--accent); color: var(--accent); }
+#qte { min-width: 24px; text-align: center; font-weight: 700; }
+.quantite-total { margin-left: 16px; }
+
+/* Footer */
+.footer { background: var(--texte); color: var(--fond); margin-top: 40px; padding-top: 56px; }
+.footer-grille { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 40px; }
+.footer h4 { margin-bottom: 14px; }
+.footer ul { list-style: none; padding: 0; margin: 0; }
+.footer li { margin-bottom: 6px; }
+.footer a:hover { color: var(--accent); }
+.footer-bas { border-top: 1px solid #4A433A; margin-top: 40px; padding-top: 20px; padding-bottom: 24px;
+              font-size: 14px; color: #B8AFA3; }
